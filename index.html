@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sai Haritha Sampath – Career Portfolio</title>
+<style>
+:root{
+  --bg:#faf8f5;--surface:#ffffff;--text:#1f2430;--muted:#5d6472;--line:#e5e1da;--accent:#c2410c;--accent-soft:#fdeee4;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#14161b;--surface:#1c1f26;--text:#eceae6;--muted:#a1a6b2;--line:#2d313b;--accent:#fb923c;--accent-soft:#2a1d14;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#14161b;--surface:#1c1f26;--text:#eceae6;--muted:#a1a6b2;--line:#2d313b;--accent:#fb923c;--accent-soft:#2a1d14;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,"Iowan Old Style",serif;line-height:1.65}
+h1,h2,h3,nav,.tag,.btn,.meta{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:flex-end;padding:22px 0;font-size:.92rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--accent)}
+.hero{padding:48px 0 56px}
+.eyebrow{color:var(--accent);font:600 .85rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
+h1{font-size:clamp(2.3rem,7vw,3.8rem);line-height:1.08;margin:.3em 0 .35em;letter-spacing:-.02em}
+.lead{font-size:1.2rem;color:var(--muted);max-width:620px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;text-decoration:none;font-weight:600;font-size:.95rem;border:1px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--bg)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:1.6rem;margin:0 0 26px;letter-spacing:-.01em}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:30px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.stat b{display:block;font:700 1.9rem system-ui,sans-serif;color:var(--accent)}
+.stat span{font:.85rem system-ui,sans-serif;color:var(--muted)}
+.job{display:grid;grid-template-columns:150px 1fr;gap:8px 28px;padding:0 0 30px}
+.meta{color:var(--muted);font-size:.88rem;padding-top:4px}
+.job h3{margin:0;font-size:1.15rem}
+.job .co{color:var(--accent);font:600 .95rem system-ui,sans-serif;margin-bottom:6px}
+.job ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+.job li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{background:var(--accent-soft);color:var(--accent);padding:5px 12px;border-radius:99px;font-size:.85rem;font-weight:500}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
+.edu{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:10px 0}
+footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font:.88rem system-ui,sans-serif}
+@media(max-width:600px){.job{grid-template-columns:1fr}nav{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+
+  <header class="hero">
+    <div class="eyebrow">Sales and Account Management</div>
+    <h1>Sai Haritha Sampath</h1>
+    <p class="lead">Sales and account management professional with 4.5+ years driving growth across EMEA, South Asia, India, the US and APAC, specialising in BFSI, insurance technology and enterprise solutions.</p>
+    <div class="cta">
+      <a class="btn primary" href="#experience">View my experience</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>4.5+</b><span>Years in sales and account management</span></div>
+      <div class="stat"><b>$6.4M</b><span>Upsell opportunities identified</span></div>
+      <div class="stat"><b>100%+</b><span>FY24 sales target exceeded</span></div>
+      <div class="stat"><b>55%</b><span>Churn risk reduced</span></div>
+    </div>
+  </header>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a results-driven sales and account management professional, specialising in BFSI, insurance technology, digital transformation and enterprise solutions, with additional experience in SAP, HR and ITSM. I identify strategic growth opportunities, drive upselling and cross-selling, expand key accounts and strengthen client retention.</p><p>My consultative approach combines commercial acumen, stakeholder management and relationship-building to align technology solutions with business objectives, with a focus on accelerating revenue growth and building long-term client partnerships. References are available on request.</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div id="jobs"></div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="tags" id="skillTags"></div>
+  </section>
+
+  <section id="achievements">
+    <h2>Achievements</h2>
+    <div class="grid" id="projectGrid"></div>
+  </section>
+
+  <section id="education">
+    <h2>Education & publications</h2>
+    <div id="eduList"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Open to new opportunities in enterprise sales and account management.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:saiharitha69@gmail.com">saiharitha69@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/sai-haritha-sampath/">LinkedIn</a>
+      <a class="btn" href="tel:+919514330299">+91 95143 30299</a>
+    </div>
+  </section>
+
+  <footer>© <span id="yr"></span> Sai Haritha Sampath. All rights reserved.</footer>
+</div>
+
+<script>
+// ---- Edit your details here ----
+const jobs=[
+  {when:"Jan 2026 – Present",role:"Associate Manager – MEA",co:"Azentio Software · Bangalore",pts:["Lead renewals and new business development in the BFSI sector across APAC and MEA.","Built and executed a go-to-market strategy with structured territory planning.","Grew qualified leads 3X within 4 months of launching the strategy.","Achieved 92% of sales targets in the first half of the fiscal year.","Negotiated a landmark deal that increased booking value by 100%.","Improved renewal processes through sunrise projects, lifting customer retention by 30%."]},
+  {when:"Apr 2024 – Dec 2025",role:"Enterprise Account Manager – Southeast Asia",co:"Azentio Software · Bangalore",pts:["Identified USD 6.4M in new upsell opportunities using data-driven strategies.","Streamlined renewal workflows through cross-functional collaboration, improving customer satisfaction.","Strengthened customer lifecycle management, contributing to a 25% increase in CLV.","Reduced churn risk by 55% through proactive engagement and early-warning renewal models.","Built a voice-of-customer feedback loop that raised account satisfaction scores by 40%."]},
+  {when:"Nov 2022 – Apr 2024",role:"Strategic Sales Specialist – MENA South",co:"Kaar Technologies · Doha, Qatar",pts:["Built a strong pipeline across unnamed accounts in the Middle East as part of a regional sales team, developing new and existing markets.","Researched and qualified leads and continually improved sales processes for sustainable growth.","Forged strategic partnerships with OEMs for joint marketing initiatives.","Penetrated accounts, maximised upselling, and streamlined renewals to improve retention.","Collected monthly customer feedback to improve the offering around real pain points.","Coordinated with regional GBM, RMG and Marketing teams to drive sales initiatives."]},{when:"Jan 2022 – Nov 2022",role:"Enterprise Account Manager – Qatar & UAE",co:"Kaar Technologies · Doha, Qatar",pts:["Built and executed go-to-market strategies for upcoming digitalisation waves.","Worked with C-level decision makers across industries on their SAP digital roadmap journeys.","Ran demos and presented COE-based next-gen solutions for customer pain points.","Supported Sales and Marketing on lead-generation activities.","Expanded the partner ecosystem across regions, creating multiple win-win partnerships."]},
+  {when:"Mar 2021 – Dec 2021",role:"Business Manager – India",co:"TechCiti Technologies · Bangalore",pts:["Consistently made 50 sales calls a day to maximise market penetration.","Held 2 new strategic meetings every week to widen the lead funnel.","Identified and managed opportunities to keep a robust sales funnel.","Led pipeline development for Field Sales, driving revenue growth."]}
+];
+const skills=["Renewal Specialist","Strategic Planning","Negotiation","Sales Forecasting","Customer Retention Strategy","Conflict Resolution","Data Analysis & Reporting","Inside Sales","Lead Generation","B2B Sales","End-to-End Sales","Key Account Management","Global Sales","Marketing","Branding","Results Focus","BFSI","Insurance Technology","SAP","Digital Transformation"];
+const projects=[
+  {t:"$1.12M Book and Bill GM",d:"Achieved Book and Bill GM of $1.12M and opening UOB GM of $1.3M across SAP, BFSI and HR sales.",tags:[]},{t:"69% growth in existing accounts",d:"Grew gross margin in existing accounts by 69% through newer opportunities.",tags:[]},{t:"Gold Partner status, Qatar",d:"Played a key role in elevating the company to Gold Partner status in Qatar.",tags:[]},{t:"Star Performer of the Month",d:"Earned the title multiple times for consistently exceeding performance benchmarks.",tags:[]},{t:"Two major project wins",d:"Won two high-value, large projects in a highly competitive setting.",tags:[]},{t:"Sales Champion",d:"Awarded for closing 9 deals in a single month.",tags:[]},{t:"100%+ of FY24 target",d:"Exceeded sales targets by over 100% in FY24 and generated IP and DigiVerZ revenue of up to 0.65 Cr.",tags:[]},
+  {t:"Six key contracts closed",d:"Strengthened risk mitigation and secured favourable terms through skilled negotiation.",tags:[]},{t:"6 new logos in a quarter",d:"Secured new logos from large and mid-market enterprises.",tags:[]},{t:"OKR Champion",d:"Recognised for leadership in achieving strategic objectives for the business unit.",tags:[]},{t:"2 logos via demand generation",d:"Acquired two new logos through demand generation and marketing activities.",tags:[]},
+  {t:"Global go-to-market strategy",d:"Helped shape and implement go-to-market strategies across the globe, boosting competitive edge and sales results.",tags:[]},{t:"$250K new business captured",d:"Identified and captured $250K in new opportunities using deep solution expertise.",tags:[]},{t:"Regional market database",d:"Built a database for the Middle East, Southeast Asian and Indian markets to support targeted sales.",tags:[]}
+];
+const edu=[
+  {n:"B.E. Computer Science, Kongu Engineering College, Erode · GPA 8.67",y:"Aug 2018 – Jun 2022"},
+  {n:"Elsevier publication: An analysis of machine learning models for sentiment analysis of Tamil code-mixed data",y:"Publication"},{n:"IEEE International Conference on Emerging Technologies and Applications for a Smart and Sustainable World",y:"Conference"}
+];
+// ---- Rendering ----
+document.getElementById("jobs").innerHTML=jobs.map(j=>
+ `<div class="job"><div class="meta">${j.when}</div><div><h3>${j.role}</h3><div class="co">${j.co}</div><ul>${j.pts.map(p=>`<li>${p}</li>`).join("")}</ul></div></div>`).join("");
+document.getElementById("skillTags").innerHTML=skills.map(s=>`<span class="tag">${s}</span>`).join("");
+document.getElementById("projectGrid").innerHTML=projects.map(p=>
+ `<div class="card"><h3>${p.t}</h3><p>${p.d}</p><div class="tags">${p.tags.map(t=>`<span class="tag">${t}</span>`).join("")}</div></div>`).join("");
+document.getElementById("eduList").innerHTML=edu.map(e=>`<div class="edu"><span>${e.n}</span><span class="meta">${e.y}</span></div>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
